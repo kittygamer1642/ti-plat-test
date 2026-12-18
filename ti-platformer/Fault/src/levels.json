@@ -1,0 +1,1014 @@
+{
+    "levels":
+    [
+        {
+            "name": "Getting Started",
+            "spawn_pos": {
+                "x": 50,
+                "y": 50
+            },
+            "caption":"Arrow keys to move.",
+            "objects": [
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": "100",
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 77,
+                        "y": 94,
+                        "w": "40",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": 77,
+                        "y": 94,
+                        "w": "40",
+                        "h": "10"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 107,
+                        "y": 64,
+                        "w": "10",
+                        "h": "40"
+                    },
+                    "end": {
+                        "x": 107,
+                        "y": 64,
+                        "w": "10",
+                        "h": "40"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 20,
+                        "y": 94,
+                        "w": "10",
+                        "h": "40"
+                    },
+                    "end": {
+                        "x": 20,
+                        "y": 94,
+                        "w": "10",
+                        "h": "40"
+                    }
+                },
+                {
+                    "type": "Goal",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#00FF00",
+                    "start": {
+                        "x": 257,
+                        "y": 187,
+                        "w": "20",
+                        "h": "20"
+                    },
+                    "end": {
+                        "x": 257,
+                        "y": 187,
+                        "w": "20",
+                        "h": "20"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Danger",
+            "spawn_pos": {
+                "x": 50,
+                "y": 50
+            },
+            "caption":"Watch out for courrupted walls!",
+            "objects": [
+                {
+                "type": "Solid",
+                "start_time": 0,
+                "end_time": "100",
+                "loop": true,
+                "color": "#000000",
+                "start": {
+                    "x": 77,
+                    "y": 93,
+                    "w": "40",
+                    "h": "10"
+                },
+                "end": {
+                    "x": 77,
+                    "y": 93,
+                    "w": "40",
+                    "h": "10"
+                }
+                },
+                {
+                "type": "Solid",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#000000",
+                "start": {
+                    "x": 117,
+                    "y": 1,
+                    "w": "10",
+                    "h": "102"
+                },
+                "end": {
+                    "x": 117,
+                    "y": 1,
+                    "w": "10",
+                    "h": "102"
+                }
+                },
+                {
+                "type": "Solid",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#000000",
+                "start": {
+                    "x": 1,
+                    "y": 93,
+                    "w": "40",
+                    "h": "10"
+                },
+                "end": {
+                    "x": 1,
+                    "y": 93,
+                    "w": "40",
+                    "h": "10"
+                }
+                },
+                {
+                "type": "Goal",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#00FF00",
+                "start": {
+                    "x": 257,
+                    "y": 187,
+                    "w": "20",
+                    "h": "20"
+                },
+                "end": {
+                    "x": 257,
+                    "y": 187,
+                    "w": "20",
+                    "h": "20"
+                }
+                },
+                {
+                "type": "Danger",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#FF0000",
+                "start": {
+                    "x": 136,
+                    "y": 139,
+                    "w": "10",
+                    "h": "40"
+                },
+                "end": {
+                    "x": 136,
+                    "y": 139,
+                    "w": "10",
+                    "h": "40"
+                }
+                }
+            ]
+            },
+        {
+            "name": "Weave",
+            "spawn_pos": {
+                "x": 40,
+                "y": 50
+            },
+            "objects": [
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 80,
+                        "y": 0,
+                        "w": "10",
+                        "h": "100"
+                    },
+                    "end": {
+                        "x": 80,
+                        "y": 0,
+                        "w": "10",
+                        "h": "100"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 1,
+                        "y": 147,
+                        "w": "200",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": 1,
+                        "y": 147,
+                        "w": "200",
+                        "h": "10"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 90,
+                        "y": 90,
+                        "w": "110",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": 90,
+                        "y": 90,
+                        "w": "110",
+                        "h": "10"
+                    }
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 105,
+                        "y": 122,
+                        "w": "10",
+                        "h": "25"
+                    },
+                    "end": {
+                        "x": 105,
+                        "y": 122,
+                        "w": "10",
+                        "h": "25"
+                    }
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 154,
+                        "y": 100,
+                        "w": "10",
+                        "h": "25"
+                    },
+                    "end": {
+                        "x": 154,
+                        "y": 100,
+                        "w": "10",
+                        "h": "25"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 259,
+                        "y": 1,
+                        "w": "10",
+                        "h": "200"
+                    },
+                    "end": {
+                        "x": 259,
+                        "y": 1,
+                        "w": "10",
+                        "h": "200"
+                    }
+                },
+                {
+                    "type": "Goal",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#00FF00",
+                    "start": {
+                        "x": 24,
+                        "y": 185,
+                        "w": "20",
+                        "h": "20"
+                    },
+                    "end": {
+                        "x": 24,
+                        "y": 185,
+                        "w": "20",
+                        "h": "20"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Moving Walls",
+            "spawn_pos": {
+                "x": 40,
+                "y": 125
+            },
+            "caption":"They can move too...",
+            "objects": [
+                {
+                "type": "Solid",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#000000",
+                "start": {
+                    "x": 1,
+                    "y": 147,
+                    "w": "320",
+                    "h": "10"
+                },
+                "end": {
+                    "x": 1,
+                    "y": 147,
+                    "w": "320",
+                    "h": "10"
+                }
+                },
+                {
+                "type": "Solid",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#000000",
+                "start": {
+                    "x": -1,
+                    "y": 90,
+                    "w": "320",
+                    "h": "10"
+                },
+                "end": {
+                    "x": -1,
+                    "y": 90,
+                    "w": "320",
+                    "h": "10"
+                }
+                },
+                {
+                "type": "Danger",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#FF0000",
+                "start": {
+                    "x": 105,
+                    "y": 122,
+                    "w": "10",
+                    "h": "25"
+                },
+                "end": {
+                    "x": "105",
+                    "y": 100,
+                    "w": "10",
+                    "h": "25"
+                }
+                },
+                {
+                "type": "Danger",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#FF0000",
+                "start": {
+                    "x": 211,
+                    "y": 100,
+                    "w": "10",
+                    "h": "25"
+                },
+                "end": {
+                    "x": "211",
+                    "y": 122,
+                    "w": "10",
+                    "h": "25"
+                }
+                },
+                {
+                "type": "Goal",
+                "start_time": 0,
+                "end_time": 100,
+                "loop": true,
+                "color": "#00FF00",
+                "start": {
+                    "x": 287,
+                    "y": 114,
+                    "w": "20",
+                    "h": "20"
+                },
+                "end": {
+                    "x": 287,
+                    "y": 114,
+                    "w": "20",
+                    "h": "20"
+                }
+                }
+            ]
+        },
+        {
+            "name": "Tunnel Rush",
+            "spawn_pos": {
+                "x": 20,
+                "y": 25
+            },
+            "objects": [
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": "0",
+                        "y": 147,
+                        "w": "125",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": "0",
+                        "y": 147,
+                        "w": "125",
+                        "h": "10"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 39,
+                        "y": 90,
+                        "w": "280",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": 39,
+                        "y": 90,
+                        "w": "280",
+                        "h": "10"
+                    }
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": "200",
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 264,
+                        "y": 100,
+                        "w": "10",
+                        "h": "47"
+                    },
+                    "end": {
+                        "x": 0,
+                        "y": 100,
+                        "w": "10",
+                        "h": "47"
+                    }
+                },
+                {
+                    "type": "Goal",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#00FF00",
+                    "start": {
+                        "x": 287,
+                        "y": 114,
+                        "w": "20",
+                        "h": "20"
+                    },
+                    "end": {
+                        "x": 287,
+                        "y": 114,
+                        "w": "20",
+                        "h": "20"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 39,
+                        "y": "0",
+                        "w": "10",
+                        "h": "100"
+                    },
+                    "end": {
+                        "x": 39,
+                        "y": "0",
+                        "w": "10",
+                        "h": "100"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 169,
+                        "y": 147,
+                        "w": "150",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 169,
+                        "y": 147,
+                        "w": "150",
+                        "h": 10
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 115,
+                        "y": 157,
+                        "w": 10,
+                        "h": "30"
+                    },
+                    "end": {
+                        "x": 115,
+                        "y": 157,
+                        "w": 10,
+                        "h": "30"
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 115,
+                        "y": 187,
+                        "w": "64",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 115,
+                        "y": 187,
+                        "w": "64",
+                        "h": 10
+                    }
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 169,
+                        "y": 157,
+                        "w": 10,
+                        "h": "30"
+                    },
+                    "end": {
+                        "x": 169,
+                        "y": 157,
+                        "w": 10,
+                        "h": "30"
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Maze",
+            "spawn_pos": {
+                "x": 20,
+                "y": 25
+            },
+            "objects": [
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 1,
+                        "y": 147,
+                        "w": "75",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": 1,
+                        "y": 147,
+                        "w": "75",
+                        "h": "10"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 39,
+                        "y": 90,
+                        "w": "235",
+                        "h": "10"
+                    },
+                    "end": {
+                        "x": 39,
+                        "y": 90,
+                        "w": "235",
+                        "h": "10"
+                    }
+                    
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": "150",
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 309,
+                        "y": 1,
+                        "w": "10",
+                        "h": "39"
+                    },
+                    "end": {
+                        "x": 115,
+                        "y": 1,
+                        "w": "10",
+                        "h": "39"
+                    }
+                    
+                },
+                {
+                    "type": "Goal",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#00FF00",
+                    "start": {
+                        "x": 287,
+                        "y": 114,
+                        "w": "20",
+                        "h": "20"
+                    },
+                    "end": {
+                        "x": 287,
+                        "y": 114,
+                        "w": "20",
+                        "h": "20"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 39,
+                        "y": "0",
+                        "w": "10",
+                        "h": "50"
+                    },
+                    "end": {
+                        "x": 39,
+                        "y": "0",
+                        "w": "10",
+                        "h": "50"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 124,
+                        "y": 147,
+                        "w": "150",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 124,
+                        "y": 147,
+                        "w": "150",
+                        "h": 10
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 115,
+                        "y": 40,
+                        "w": 10,
+                        "h": "60"
+                    },
+                    "end": {
+                        "x": 115,
+                        "y": 40,
+                        "w": 10,
+                        "h": "60"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 31,
+                        "y": 157,
+                        "w": 10,
+                        "h": "30"
+                    },
+                    "end": {
+                        "x": 31,
+                        "y": 157,
+                        "w": 10,
+                        "h": "30"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 164,
+                        "y": 40,
+                        "w": "155",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 164,
+                        "y": 40,
+                        "w": "155",
+                        "h": 10
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 124,
+                        "y": 157,
+                        "w": 10,
+                        "h": "50"
+                    },
+                    "end": {
+                        "x": 124,
+                        "y": 157,
+                        "w": 10,
+                        "h": "50"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 211,
+                        "y": 200,
+                        "w": 10,
+                        "h": "40"
+                    },
+                    "end": {
+                        "x": 211,
+                        "y": 200,
+                        "w": 10,
+                        "h": "40"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 74,
+                        "y": 200,
+                        "w": 10,
+                        "h": "40"
+                    },
+                    "end": {
+                        "x": 74,
+                        "y": 200,
+                        "w": 10,
+                        "h": "40"
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 261,
+                        "y": 200,
+                        "w": "60",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 261,
+                        "y": 200,
+                        "w": "60",
+                        "h": 10
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 264,
+                        "y": 100,
+                        "w": 10,
+                        "h": "48"
+                    },
+                    "end": {
+                        "x": 264,
+                        "y": 100,
+                        "w": 10,
+                        "h": "48"
+                    }
+                    
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": "200",
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 274,
+                        "y": 90,
+                        "w": "45",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 274,
+                        "y": 90,
+                        "w": "5",
+                        "h": 10
+                    }
+                    
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 221,
+                        "y": 200,
+                        "w": "40",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 256,
+                        "y": 200,
+                        "w": "5",
+                        "h": 10
+                    }
+                    
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 211,
+                        "y": 157,
+                        "w": "10",
+                        "h": "20"
+                    },
+                    "end": {
+                        "x": 211,
+                        "y": 180,
+                        "w": "10",
+                        "h": "20"
+                    }
+                    
+                },
+                {
+                    "type": "Danger",
+                    "start_time": 0,
+                    "end_time": "200",
+                    "loop": true,
+                    "color": "#FF0000",
+                    "start": {
+                        "x": 1,
+                        "y": 120,
+                        "w": "40",
+                        "h": 10
+                    },
+                    "end": {
+                        "x": 224,
+                        "y": 120,
+                        "w": "40",
+                        "h": 10
+                    }
+                    
+                },
+                {
+                    "type": "Solid",
+                    "start_time": 0,
+                    "end_time": 100,
+                    "loop": true,
+                    "color": "#000000",
+                    "start": {
+                        "x": 124,
+                        "y": 130,
+                        "w": 10,
+                        "h": "18"
+                    },
+                    "end": {
+                        "x": 124,
+                        "y": 130,
+                        "w": 10,
+                        "h": "18"
+                    }
+                    
+                }
+                
+            ]
+            
+        }
+    ]
+}
